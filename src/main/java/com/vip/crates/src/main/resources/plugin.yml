@@ -1,0 +1,17 @@
+
+name: CratesPlugin
+version: 1.0.0
+main: com.vip.crates.CratesPlugin
+api-version: '1.21'
+author: VIP
+description: Custom Minecraft Crates Plugin
+
+commands:
+  crate:
+    description: Crate management command
+    usage: /crate
+
+permissions:
+  crates.admin:
+    description: Manage crates
+    default: op
