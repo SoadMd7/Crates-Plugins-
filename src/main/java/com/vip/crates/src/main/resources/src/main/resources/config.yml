@@ -1,0 +1,13 @@
+
+crates:
+  vote:
+    rewards:
+      - "give %player% diamond 5"
+      - "give %player% emerald 10"
+      - "give %player% golden_apple 3"
+
+  legendary:
+    rewards:
+      - "give %player% diamond_block 5"
+      - "give %player% netherite_ingot 2"
+      - "give %player% enchanted_golden_apple 1"
